@@ -4,7 +4,7 @@
     "href": "declaration-ia.html",
     "title": "Déclaration IA",
     "section": "",
-    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
+    "text": "Aucun usage significatif de l’IA générative n’a influencé le site remis."
   },
   {
     "objectID": "parcours.html",
@@ -65,29 +65,29 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Prénom Nom",
+    "title": "Ève Richard",
     "section": "",
-    "text": "Court paragraphe de présentation académique ou professionnelle."
+    "text": "Ève Richard est étudiante au baccalauréat en statistique et science des données à l’université Laval. Elle a gradué avec un DEC en sciences humaines profil mathématiques du CEGEP Champlain St. Lawrence. Elle y a reçu le prix “Highest academic achievement in the social sciences”.\nElle travaille au Ministère de l’Environnement, dans une équipe de traitement de données, depuis l’été 2026. Elle est aussi auxiliaire d’enseignement pour le département de mathématiques et statistiques de l’université Laval."
   },
   {
     "objectID": "index.html#présentation",
     "href": "index.html#présentation",
-    "title": "Prénom Nom",
+    "title": "Ève Richard",
     "section": "",
-    "text": "Court paragraphe de présentation académique ou professionnelle."
+    "text": "Ève Richard est étudiante au baccalauréat en statistique et science des données à l’université Laval. Elle a gradué avec un DEC en sciences humaines profil mathématiques du CEGEP Champlain St. Lawrence. Elle y a reçu le prix “Highest academic achievement in the social sciences”.\nElle travaille au Ministère de l’Environnement, dans une équipe de traitement de données, depuis l’été 2026. Elle est aussi auxiliaire d’enseignement pour le département de mathématiques et statistiques de l’université Laval."
   },
   {
     "objectID": "index.html#intérêts",
     "href": "index.html#intérêts",
-    "title": "Prénom Nom",
+    "title": "Ève Richard",
     "section": "Intérêts",
-    "text": "Intérêts\n\nScience des données\nProgrammation R\nVisualisation"
+    "text": "Intérêts\n\nScience des données\nProgrammation R\nProgrammation SQL\nVisualisation\nRégression linéaire\nApplications en sciences sociales et de l’environnement"
   },
   {
     "objectID": "index.html#liens",
     "href": "index.html#liens",
-    "title": "Prénom Nom",
+    "title": "Ève Richard",
     "section": "Liens",
-    "text": "Liens\n\nGitHub: https://github.com/identifiant\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
+    "text": "Liens\n\nGitHub universitaire: https://github.com/identifiant\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
   }
 ]

@@ -1,20 +1,30 @@
 ---
-title: "Prénom Nom"
+title: "Ève Richard"
 embed-resources: true
 ---
 
 ## Présentation
 
-Court paragraphe de présentation académique ou professionnelle.
+Ève Richard est étudiante au baccalauréat en statistique et science des données à l'université Laval. Elle a gradué avec un DEC en sciences humaines profil mathématiques du CEGEP Champlain St. Lawrence. Elle y a reçu le prix "Highest academic achievement in the social sciences".
+
+Elle travaille au Ministère de l'Environnement, dans une équipe de traitement de données, depuis l'été 2026. Elle est aussi auxiliaire d'enseignement pour le département de mathématiques et statistiques de l'université Laval.
 
 ## Intérêts
 
 - Science des données
+
 - Programmation R
+
+- Programmation SQL
+
 - Visualisation
+
+- Régression linéaire
+
+- Applications en sciences sociales et de l'environnement
 
 ## Liens
 
-- GitHub: <https://github.com/identifiant>
+- GitHub universitaire: <https://github.com/identifiant>
 - Site publié: <https://identifiant.github.io/nom-du-depot/>
 - Portfolio public ou trace publique, si autorisé: <lien>
