@@ -25,6 +25,7 @@ Elle travaille au Ministère de l'Environnement, dans une équipe de traitement 
 
 ## Liens
 
-- GitHub universitaire: <https://github.com/identifiant>
-- Site publié: <https://identifiant.github.io/nom-du-depot/>
+- GitHub universitaire: <https://github.com/Eve-Richard4>
+- Site publié: <https://eve-richard4.github.io/stt-4230-site-personnel/>
+- LinkedIn: <https://www.linkedin.com/in/eve-richard-dms-ulaval/>
 - Portfolio public ou trace publique, si autorisé: <lien>
