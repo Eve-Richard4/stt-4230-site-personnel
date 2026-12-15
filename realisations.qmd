@@ -1,11 +1,12 @@
 ---
 title: "Réalisations"
-embed-resources: true
+
 html:
   code-fold: true
+  embed-resources: false
 ---
 
-## Portfolio: ggplot2 avancé
+## Portfolio : ggplot2 avancé
 
 #### Contexte
 Cette réalisation a été faite dans le cadre d'une exploration guidée des visualisations avec 
@@ -15,7 +16,7 @@ On y visualise les données de `quakes` un jeu de données natif de R. Les visua
 sont basées sur des exemples puis peaufinées afin d'arriver à un résultat plus précis et
 agréable visuellement.
 
-#### Production:
+#### Production
 ```{r}
 #| echo: false
 #| code-fold: true
@@ -77,7 +78,7 @@ ggplot(quakes)+
 
 
 #### Outils
-
+* logiciel R
 * package `ggplot2`
 * consignes du laboratoire du cours STT-4230 : [Ici](https://aureliennicosiaulaval.github.io/programmation-pour-la-science-des-donnees/exercices/modules-05-06-graphiques-r.html){target="_blank"}.
 
@@ -176,23 +177,50 @@ ggplot(quakes)+
 
 
 
-## Réalisation 2: projet ou module avancé
+## Projet : ShinyApp de A à Z
 
-Contexte:
+#### Contexte
+Cette réalisation a été faite dans le cadre d'un plus large projet en équipe visualisant les données de l'indice de la qualité de l'air mesuré par 
+les stations du Québec entre 2015 et 2025. Le site est disponible [ici](){target="_blank"}. La shiny app qui suit a été planifiée et élaborée par moi
+pour pésenter plusieurs indicateurs selon diférentes échelles géographiques et temporelles.
 
-Production:
 
-Outils:
+#### Production
 
-Validation ou vérification:
+<iframe
+  src="https://01a23f40-93d3-986d-84ad-248d0eb8e9fc.share.connect.posit.cloud//"
+  width="800"
+  height="700"
+  frameborder="0">
+</iframe>
 
-Ce que cette réalisation démontre:
+#### Outils
 
-Limite ou amélioration possible:
+* logiciel R
+* package `shiny`, `ggplot2`, `dplyr` et plus
+* Posit Cloud Connect (hébergement)
 
-Trace source dans le projet ou le module:
+#### Validation ou vérification
 
-Lien public, seulement si autorisé:
+Plusieurs tests unitaires étaient présent dans le code de traitement des données, qui doit rester privé. 
+L'application fut aussi testée en profondeur par moi et mes coéquipières.
+
+#### Ce que cette réalisation démontre
+
+Cette réalisation démontre la capacité de développer une shiny app de A à Z pour
+visualiser de vraies données. Ce projet aussi a nécéssité beaucoup de débrouillardise pour trouver les outils
+de shiny app appropriés.
+
+#### Limite ou amélioration possible
+
+Plusieurs améliorations sont possibles. Plusieurs listes pour l'interface sont
+écrites manuellement, mais certaines auraient pu être créées dynamiquement selon 
+les données. De plus, des analyses mensuelles et des indicateurs visuels de changement
+de saison auraient aidés à explorer le modèle sinusoidale de la qualité de l'air moyenne journalière.
+
+#### Trace source dans le projet ou le module
+
+
 
 ## Justification technique courte
 
