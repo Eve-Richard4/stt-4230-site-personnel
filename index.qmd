@@ -5,21 +5,17 @@ embed-resources: true
 
 ## Présentation
 
-Ève Richard est étudiante au baccalauréat en statistique et science des données à l'université Laval. Elle a gradué avec un DEC en sciences humaines profil mathématiques du CEGEP Champlain St. Lawrence. Elle y a reçu le prix "Highest academic achievement in the social sciences".
+Ève Richard est étudiante au baccalauréat en statistique et science des données à l'université Laval. 
 
-Elle travaille au Ministère de l'Environnement, dans une équipe de traitement de données, depuis l'été 2026. Elle est aussi auxiliaire d'enseignement pour le département de mathématiques et statistiques de l'université Laval.
+Elle travaille au Ministère de l'Environnement, dans une équipe de traitement de données. 
+
+Son intérêt professionnel est l'application de techniques de statistique prédictive and descriptive en sciences sociales et en environnement.
 
 ## Intérêts
 
 - Science des données
 
-- Programmation R
-
-- Programmation SQL
-
-- Visualisation
-
-- Régression linéaire
+- Programmation R et SQL
 
 - Applications en sciences sociales et de l'environnement
 
