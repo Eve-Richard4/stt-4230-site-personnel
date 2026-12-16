@@ -7,7 +7,7 @@ embed-resources: true
 
 ### Académique
 
-Son parcours débute au CEGEP Champlain St. Lawrence. Elle a gradué avec la distintion "Highest academic achievemnt in the Social Sciences" (meilleur accomplissement académique en sciences humaines). Son diplôme est un DEC en sciences humaines, profil mathématiques.
+Son parcours débute au CEGEP Champlain St. Lawrence. Elle a gradué avec la distintion "Highest academic achievement in the Social Sciences" (meilleur accomplissement académique en sciences humaines). Son diplôme est un DEC en sciences humaines, profil mathématiques.
 
 Son parcours se poursuit à l'université Laval. Elle est inscrite au baccalauréat en statistique et science des données, en deuxième année.
 
@@ -15,9 +15,10 @@ Son parcours se poursuit à l'université Laval. Elle est inscrite au baccalaur�
 
 Ses premières expériences en camp de jour et en tourisme développent son sens des responsabilités et ses capacités de communication interpersonelle.
 
-Elle est auxiliaire d'enseignement au département de mathématique et statistique de l'université Laval depuis l'automne 2025.
+Elle est auxiliaire d'enseignement au département de mathématiques et statistique de l'université Laval depuis l'automne 2025.
 
-Elle travaille au Ministère de l'Environnement, dans une équipe de traitement de données depuis l'été 2026. Elle y a créé une fonction SQL importante pour l'organisation, effectue des requêtes SQL, et participe au développement de rapports Power BI.
+Elle travaille au Ministère de l’Environnement, de la Lutte contre les changements
+climatiques, de la Protection de la biodiversité, de la Faune et des Parcs, dans une équipe de traitement de données depuis l'été 2026. Elle y fait de la programmation SQL et participe au développement de rapports Power BI.
 
 ### Connexe
 

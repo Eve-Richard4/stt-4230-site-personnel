@@ -127,7 +127,8 @@ ggplot(data = quakes, mapping = aes(
 geom_boxplot()+
 geom_jitter(aes(colour = region), alpha = 0.25) +
   labs(
-    title = "Nombre de stations ayant rapporté les séismes\nselon leur classe de magnitude",
+    title = "Nombre de stations ayant rapporté les séismes\n
+    selon leur classe de magnitude",
     x = "classe de magnitude",
     y="nombre de stations",
     colour= "Région"
@@ -136,7 +137,8 @@ geom_jitter(aes(colour = region), alpha = 0.25) +
   scale_y_continuous(breaks = seq(20, 120, 20)) +
   guides(colour = guide_legend(position = "inside"))+
   theme(
-    plot.title = element_text(hjust = 0.5, face = "bold", size = 15),  # permet de centrer le titre
+    plot.title = element_text(hjust = 0.5, face = "bold", size = 15),  
+      # permet de centrer le titre
     legend.title=element_text(hjust = 0.5),
     legend.position.inside = c(0.85,0.3)
   )
@@ -151,8 +153,10 @@ geom_jitter(aes(colour = region), alpha = 0.25) +
 
 ggplot(quakes)+
   geom_point(aes(x=mag, y = stations, colour = region))+
-  geom_smooth(method = "lm", aes(x=mag, y= stations, linetype = "Régression"), se = FALSE, colour = "black", formula = y ~ x) +
-  geom_smooth(aes(x=mag, y = stations,colour = region, linetype = "Lissage"), method = "loess", formula = y ~ x) +
+  geom_smooth(method = "lm", aes(x=mag, y= stations, linetype = "Régression"), 
+              se = FALSE, colour = "black", formula = y ~ x) +
+  geom_smooth(aes(x=mag, y = stations,colour = region, linetype = "Lissage"), 
+              method = "loess", formula = y ~ x) +
   labs(
     x = "Magnitude du séisme",
     y = "Nombre de stations rapportant le séisme",
@@ -161,7 +165,8 @@ ggplot(quakes)+
   ) +
   theme_minimal() +
   theme(
-    legend.key.width = unit(1.5, "cm"),  # pour élargir les extraits de droites dans la légende 
+    legend.key.width = unit(1.5, "cm"),  
+      # pour élargir les extraits de droites dans la légende 
   ) +
   annotate(
     geom = "text", 
@@ -182,7 +187,7 @@ ggplot(quakes)+
 #### Contexte
 Cette réalisation a été faite dans le cadre d'un plus large projet en équipe visualisant les données de l'indice de la qualité de l'air mesuré par 
 les stations du Québec entre 2015 et 2025. Le site est disponible [ici](https://julianne6.github.io/projet-stt-4230-public/){target="_blank"}. La shiny app qui suit a été planifiée et élaborée par moi
-pour pésenter plusieurs indicateurs selon diférentes échelles géographiques et temporelles.
+pour présenter plusieurs indicateurs selon différentes échelles géographiques et temporelles.
 
 
 #### Production
@@ -202,7 +207,7 @@ pour pésenter plusieurs indicateurs selon diférentes échelles géographiques 
 
 #### Validation ou vérification
 
-Plusieurs tests unitaires étaient présent dans le code de traitement des données, qui doit rester privé. 
+Plusieurs tests unitaires étaient présents dans le code de traitement des données, qui doit rester privé. 
 L'application fut aussi testée en profondeur par moi et mes coéquipières.
 
 #### Ce que cette réalisation démontre
@@ -214,9 +219,8 @@ de shiny app appropriés.
 #### Limite ou amélioration possible
 
 Plusieurs améliorations sont possibles. Plusieurs listes pour l'interface sont
-écrites manuellement, mais certaines auraient pu être créées dynamiquement selon 
-les données. De plus, des analyses mensuelles et des indicateurs visuels de changement
-de saison auraient aidés à explorer le modèle sinusoidale de la qualité de l'air moyenne journalière.
+écrites manuellement, mais certaines auraient plutôt pu être créées dynamiquement. De plus, des analyses mensuelles et des indicateurs visuels de changement
+de saison auraient aidés à explorer la tendance sinusoidale de la qualité de l'air moyenne journalière.
 
 #### Trace source dans le projet ou le module
 
@@ -224,4 +228,4 @@ Les fichiers nécessaires au fonctionnement de l'app ont été copiés dans ce r
 
 #### Justification technique courte
 
-L'utilisation d'une shiny app simple inclue dans un site plus large permet la réutilsation. Un changement sera visible sur le site du projet complet et cette page, sans étape supplémentaire.
+L'utilisation d'une shiny app simple inclue dans un site plus large permet la réutilisation. Un changement sera visible sur le site du projet complet et cette page, sans étape supplémentaire.
